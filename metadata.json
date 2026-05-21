@@ -1,0 +1,6 @@
+{
+  "name": "IELTS Mastery",
+  "description": "AI 雅思学习助手 - 听说读写全方位智能训练与实时评估反馈",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
